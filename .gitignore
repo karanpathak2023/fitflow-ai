@@ -1,0 +1,17 @@
+# Node / Next.js
+node_modules/
+.next/
+dist/
+out/
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment & OS
+.env
+.env.local
+.DS_Store
+Thumbs.db
