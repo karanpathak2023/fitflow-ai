@@ -1,6 +1,6 @@
 # FitFlow AI
 
-An adaptive, AI-powered workout and fitness habit tracker built with FastAPI and Next.js.
+**An adaptive, AI-powered workout and fitness habit tracker built with FastAPI and Next.js.**
 
 ## Tech Stack
 - **Frontend:** Next.js (React) + Tailwind CSS
